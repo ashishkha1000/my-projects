@@ -129,7 +129,7 @@ flutter build apk --release  # builds build/app/outputs/flutter-apk/app-release.
 Tested with **Flutter 3.24.3**, **JDK 17** and **Gradle 8.7**.
 
 - If your default Java is newer than 17, uncomment `org.gradle.java.home` in `android/gradle.properties` and point it at a JDK 17.
-- On Windows, build from a short folder path (for example `C:\devlutter-health-app`). Very long paths can go over the 260-character limit during shader compilation.
+- On Windows, build from a short folder path (for example `C:\dev\flutter-health-app`). Very long paths can go over the 260-character limit during shader compilation.
 - The release build is signed with the debug key. Add your own signing config before publishing.
 
 ---
