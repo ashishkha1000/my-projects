@@ -2,10 +2,10 @@
   <img src="screenshots/app_icon.png" width="110" alt="HealthApp icon" />
 </p>
 
-<h1 align="center">HealthApp</h1>
+<h1 align="center">Flutter Health App</h1>
 
 <p align="center">
-  An all-in-one wellness and healthcare app for corporate employees and individuals, built with Flutter.<br/>
+  <b>HealthApp</b>: an all-in-one wellness and healthcare app for corporate employees and individuals, built with Flutter.<br/>
   Book doctors, lab tests, medicines and health checkups, manage insurance claims, and track steps, sleep and water.
 </p>
 
@@ -16,9 +16,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ashishkha1000/my-projects/releases/download/healthapp-v1.0.0/HealthApp-v1.0.0.apk"><b>⬇ Download APK</b></a>
+  <a href="https://github.com/ashishkha1000/my-projects/releases/download/flutter-health-app-v1.0.0/HealthApp-v1.0.0.apk"><b>⬇ Download APK</b></a>
   &nbsp;•&nbsp;
-  <a href="https://github.com/ashishkha1000/my-projects/releases/download/healthapp-v1.0.0/HealthApp-Full-Flow.mp4"><b>▶ Watch the full app flow video</b></a>
+  <a href="https://github.com/ashishkha1000/my-projects/releases/download/flutter-health-app-v1.0.0/HealthApp-Full-Flow.mp4"><b>▶ Watch the full app flow video</b></a>
 </p>
 
 ---
@@ -120,7 +120,7 @@ android/app/src/main/kotlin/com/healthapp/healthapp/MainActivity.kt
 ## Getting started
 
 ```bash
-cd HealthApp
+cd my-projects/flutter-health-app
 flutter pub get
 flutter run                  # on a device or emulator
 flutter build apk --release  # builds build/app/outputs/flutter-apk/app-release.apk
@@ -129,7 +129,7 @@ flutter build apk --release  # builds build/app/outputs/flutter-apk/app-release.
 Tested with **Flutter 3.24.3**, **JDK 17** and **Gradle 8.7**.
 
 - If your default Java is newer than 17, uncomment `org.gradle.java.home` in `android/gradle.properties` and point it at a JDK 17.
-- On Windows, build from a short folder path (for example `C:\dev\HealthApp`). Very long paths can go over the 260-character limit during shader compilation.
+- On Windows, build from a short folder path (for example `C:\devlutter-health-app`). Very long paths can go over the 260-character limit during shader compilation.
 - The release build is signed with the debug key. Add your own signing config before publishing.
 
 ---
