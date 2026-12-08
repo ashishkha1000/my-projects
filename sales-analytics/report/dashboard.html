@@ -1,0 +1,17 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Sales Dashboard</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+<style>body{font-family:system-ui,sans-serif;background:#f5f7fb;margin:0;padding:24px;color:#1d2433}
+h1{margin:0 0 16px}.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.k{background:#fff;border-radius:12px;padding:14px;box-shadow:0 1px 3px #0001}.k b{display:block;font-size:22px;margin-top:4px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}.card{background:#fff;border-radius:12px;padding:16px;box-shadow:0 1px 3px #0001}
+.wide{grid-column:1/-1}small{color:#667}@media(max-width:800px){.grid{grid-template-columns:1fr}}</style></head>
+<body><h1>Sales Dashboard 2026</h1><div class="kpis"><div class="k"><small>Total revenue</small><b>₹5,86,41,724</b></div><div class="k"><small>Orders</small><b>1,958</b></div><div class="k"><small>Avg order value</small><b>₹29,950</b></div><div class="k"><small>Top product</small><b>Laptop</b></div><div class="k"><small>Top region</small><b>East</b></div><div class="k"><small>Last month growth</small><b>22.2%</b></div></div>
+<div class="grid"><div class="card wide"><h3>Monthly revenue</h3><canvas id="m" height="90"></canvas></div>
+<div class="card"><h3>Revenue by product</h3><canvas id="p"></canvas></div>
+<div class="card"><h3>Revenue by region</h3><div style="max-width:340px;margin:auto"><canvas id="r"></canvas></div></div>
+<div class="card wide"><h3>Data quality</h3><small>2040 raw rows → removed 40 duplicates, dropped 42 invalid rows → 1958 clean rows.</small></div></div>
+<script>const D={"month": {"l": ["2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12"], "v": [4742603.33, 5490444.48, 5580757.07, 4928392.2, 4958559.83, 5253459.09, 4730333.9, 4616697.28, 4615773.37, 5384003.13, 3754401.55, 4586299.2]}, "prod": {"l": ["Laptop", "Phone", "Monitor", "Headphones", "Keyboard"], "v": [33751292.56, 13642685.92, 8109658.37, 1990597.55, 1147490.03]}, "reg": {"l": ["East", "North", "South", "West"], "v": [15529163.03, 15006351.89, 14215059.52, 13891149.99]}};const inr=v=>'₹'+Math.round(v).toLocaleString('en-IN');
+new Chart(m,{type:'line',data:{labels:D.month.l,datasets:[{data:D.month.v,borderColor:'#3b5bdb',fill:true,backgroundColor:'#3b5bdb22',tension:.3}]},options:{plugins:{legend:{display:false}},scales:{y:{ticks:{callback:inr}}}}});
+new Chart(p,{type:'bar',data:{labels:D.prod.l,datasets:[{data:D.prod.v,backgroundColor:'#3b5bdb'}]},options:{indexAxis:'y',plugins:{legend:{display:false}},scales:{x:{ticks:{callback:inr}}}}});
+new Chart(r,{type:'doughnut',data:{labels:D.reg.l,datasets:[{data:D.reg.v,backgroundColor:['#3b5bdb','#12b886','#fab005','#fa5252']}]}});
+</script></body></html>

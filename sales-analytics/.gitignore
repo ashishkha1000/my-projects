@@ -1,0 +1,4 @@
+__pycache__/
+.pytest_cache/
+data/clean_sales.csv
+data/sales.db
