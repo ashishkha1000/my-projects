@@ -1,6 +1,30 @@
-# My Projects
+# Ashish Kha — Mobile & Web Developer · UGC Video Creator
 
-A collection of my apps and side projects.
+Mobile developer with **9+ years** of experience, specialising in **Android TV, OTT streaming apps and video player integrations** (ExoPlayer / Media3). I also build responsive websites and make faceless short-form UGC videos and ad scripts.
+
+📍 Mumbai, India · 🌐 Remote · 🗣️ English, Hindi, Bengali
+
+**Hire me:** [Fiverr — ashish_kha](https://www.fiverr.com/ashish_kha)
+
+## Skills
+
+| Area | Tools |
+|---|---|
+| Mobile | Kotlin, Java, Android SDK, Jetpack, Android TV / Leanback, ExoPlayer / Media3, Flutter, Dart |
+| Streaming | HLS, DASH, OTT player integration |
+| Web | HTML, CSS, JavaScript, responsive landing pages |
+| Content | UGC ad scripts & hooks, faceless video editing, voiceover, captions |
+
+## Services
+
+| Service | Includes |
+|---|---|
+| Android app & website fixes | Bug fixing, small features, crash fixes |
+| Websites & landing pages | Responsive HTML/CSS/JS business sites |
+| UGC ad scripts | Hooks and 15–60s scripts for TikTok & Reels |
+| Faceless UGC videos | Stock/AI footage, voiceover, captions, music, 9:16 |
+
+## Apps
 
 | Project | Description | Tech | Links |
 |---|---|---|---|
@@ -19,4 +43,21 @@ A collection of my apps and side projects.
   <img src="flutter-trading-app/screenshots/05_ticket_error.png" width="180"/>
   <img src="flutter-trading-app/screenshots/08_holdings.png" width="180"/>
   <img src="flutter-trading-app/screenshots/11_settings.png" width="180"/>
+</p>
+
+## UGC video sample
+
+Faceless 22-second product ad for a skincare serum: stock footage, voiceover, burned-in captions and music.
+
+▶️ [Watch the sample (MP4)](samples/ugc-serum-sample.mp4)
+
+## Service graphics
+
+<p>
+  <img src="samples/thumb-dev.png" width="270"/>
+  <img src="samples/thumb-web.png" width="270"/>
+</p>
+<p>
+  <img src="samples/thumb-ott.png" width="270"/>
+  <img src="samples/thumb-script.png" width="270"/>
 </p>
