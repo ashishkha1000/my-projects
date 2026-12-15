@@ -1,83 +1,87 @@
-# Ashish Kha — Mobile & Web Developer · UGC Video Creator
+# I Build Production-Ready Apps — Fast
 
-Full-stack freelancer: mobile, web, backend, AI and data. Mobile developer with **9+ years** of experience, specialising in **Android TV, OTT streaming apps and video player integrations** (ExoPlayer / Media3). I also build responsive websites and make faceless short-form UGC videos and ad scripts.
+**Ashish Kha** · Full-Stack Mobile & Web Developer · Mumbai, India (Remote Worldwide)
 
-📍 Mumbai, India · 🌐 Remote · 🗣️ English, Hindi, Bengali
+I turn ideas into shipped products. Cross-platform mobile apps, web apps, backends, AI tools — from first commit to app store. **9+ years building software**, specializing in Android TV, OTT streaming, and Flutter apps.
 
-**Hire me:** [Fiverr — ashish_kha](https://www.fiverr.com/ashish_kha)
+> **Looking for a developer?** I deliver working MVPs in 2–3 weeks, not months.
+> [Hire me on Fiverr](https://www.fiverr.com/ashish_kha) · ashishkha1000@gmail.com
 
-## Skills
+---
 
-| Area | Tools |
-|---|---|
-| Mobile | Kotlin, Java, Android SDK, Jetpack, Android TV / Leanback, ExoPlayer / Media3, Flutter, Dart |
-| Streaming | HLS, DASH, OTT player integration |
-| Web | HTML, CSS, JavaScript, responsive web apps & landing pages |
-| Backend | Python, FastAPI, SQLAlchemy, PostgreSQL, JWT auth, Docker, pytest |
-| AI | Claude API, RAG (retrieval-augmented generation), chatbots, document Q&A |
-| Data | pandas, ETL pipelines, SQLite/SQL, dashboards |
-| Content | UGC ad scripts & hooks, faceless video editing, voiceover, captions |
+## What I Build
 
-## Services
+| Need | What You Get | Tech |
+|------|-------------|------|
+| **Mobile App** | Cross-platform iOS & Android, Play Store ready | Flutter, Dart, Kotlin |
+| **Web App** | Responsive, fast, production-grade | HTML, CSS, JavaScript |
+| **Backend / API** | Auth, payments, database, Docker deploy | Python, FastAPI, PostgreSQL |
+| **AI Assistant** | Chatbot that answers from your own docs | Claude API, RAG, FastAPI |
+| **Data Dashboard** | Automated reports and KPI tracking | Python, pandas, Chart.js |
 
-| Service | Includes |
-|---|---|
-| Android app & website fixes | Bug fixing, small features, crash fixes |
-| Websites & landing pages | Responsive HTML/CSS/JS business sites |
-| REST APIs & backends | Auth, databases, payments-style flows, Docker deploys |
-| AI assistants | Chatbots that answer from your own docs, with citations |
-| Data & dashboards | Clean messy spreadsheets, automate reports, KPI dashboards |
-| UGC ad scripts | Hooks and 15–60s scripts for TikTok & Reels |
-| Faceless UGC videos | Stock/AI footage, voiceover, captions, music, 9:16 |
+---
 
-## Apps
+## Shipped Projects — With Live Demos
 
-| Project | Description | Tech | Links |
-|---|---|---|---|
-| <img src="flutter-health-app/screenshots/app_icon.png" width="28" align="center"/> **[Flutter Health App](flutter-health-app/)** | All-in-one wellness and healthcare app: doctor consultations, lab tests, pharmacy, health checkups, insurance claims, and step, sleep and water tracking | Flutter · Dart · Kotlin | [APK](https://github.com/ashishkha1000/my-projects/releases/download/flutter-health-app-v1.0.0/HealthApp-v1.0.0.apk) · [Demo video](https://github.com/ashishkha1000/my-projects/releases/download/flutter-health-app-v1.0.0/HealthApp-Full-Flow.mp4) |
-| <img src="flutter-trading-app/screenshots/app_icon.png" width="28" align="center"/> **[Flutter Trading App](flutter-trading-app/)** | Stock trading app on a mock real-time feed: multiple watchlists, live flashing prices (stress-tested to 200 ticks/s), buy/sell ticket with exact paise maths, live holdings P&L with live re-sorting | Flutter · Dart | [APK](https://github.com/ashishkha1000/my-projects/releases/download/flutter-trading-app-v1.0.0/TradingApp-v1.0.0.apk) · [Walkthrough video](https://github.com/ashishkha1000/my-projects/releases/download/flutter-trading-app-v1.0.0/TradingApp-Walkthrough.mp4) |
+### 1. Healthcare & Wellness App
+> Doctor consultations, lab booking, pharmacy, insurance claims, step/sleep/water tracking
 
-## Web, backend, AI & data
+**[⬇ Download APK](https://github.com/ashishkha1000/my-projects/releases/download/flutter-health-app-v1.0.0/HealthApp-v1.0.0.apk)** · **[▶ Watch Demo Video](https://github.com/ashishkha1000/my-projects/releases/download/flutter-health-app-v1.0.0/HealthApp-Full-Flow.mp4)**
 
-| Project | Description | Tech |
-|---|---|---|
-| **[NovaBank — Banking Web App](banking-web-app/)** | Internet banking: accounts, statements with CSV export, OTP-secured transfers with limits, payees with IFSC validation, bill pay, FDs, loan EMI, card controls | HTML · CSS · JavaScript |
-| **[ShopCore API](backend-api/)** | E-commerce REST backend: JWT auth and roles, catalogue, cart, transactional checkout with stock locking, GST pricing, order state machine | Python · FastAPI · PostgreSQL · Docker |
-| **[DocAssist — AI Document Q&A](ai-assistant/)** | RAG assistant that answers questions from your documents with citations, CLI and HTTP API | Python · Claude API · FastAPI |
-| **[Sales Analytics](sales-analytics/)** | ETL pipeline that cleans messy sales data, loads SQLite, computes KPIs and builds an interactive dashboard | Python · pandas · SQL · Chart.js |
+Built with: Flutter, Dart, Kotlin · [View Code →](flutter-health-app/)
 
-<p>
-  <img src="banking-web-app/screenshots/02_dashboard.png" width="370"/>
-  <img src="sales-analytics/screenshots/dashboard.png" width="370"/>
-</p>
+---
 
-<p>
-  <img src="flutter-health-app/screenshots/05_home.png" width="180"/>
-  <img src="flutter-health-app/screenshots/07_doctor_booking.png" width="180"/>
-  <img src="flutter-health-app/screenshots/13_insurance.png" width="180"/>
-  <img src="flutter-health-app/screenshots/16_step_tracker.png" width="180"/>
-</p>
+### 2. Stock Trading App
+> Real-time price feed (stress-tested at 200 ticks/sec), watchlists, buy/sell tickets, live P&L tracking
 
-<p>
-  <img src="flutter-trading-app/screenshots/01_watchlist.png" width="180"/>
-  <img src="flutter-trading-app/screenshots/05_ticket_error.png" width="180"/>
-  <img src="flutter-trading-app/screenshots/08_holdings.png" width="180"/>
-  <img src="flutter-trading-app/screenshots/11_settings.png" width="180"/>
-</p>
+**[⬇ Download APK](https://github.com/ashishkha1000/my-projects/releases/download/flutter-trading-app-v1.0.0/TradingApp-v1.0.0.apk)** · **[▶ Watch Walkthrough](https://github.com/ashishkha1000/my-projects/releases/download/flutter-trading-app-v1.0.0/TradingApp-Walkthrough.mp4)**
 
-## UGC video sample
+Built with: Flutter, Dart · [View Code →](flutter-trading-app/)
 
-Faceless 22-second product ad for a skincare serum: stock footage, voiceover, burned-in captions and music.
+---
 
-▶️ [Watch the sample (MP4)](samples/ugc-serum-sample.mp4)
+### 3. Internet Banking Web App — NovaBank
+> Account statements with CSV export, OTP-secured transfers, payee management with IFSC validation, bill pay, FDs, loan EMI calculator, card controls
 
-## Service graphics
+Built with: HTML, CSS, JavaScript · [View Code →](banking-web-app/)
 
-<p>
-  <img src="samples/thumb-dev.png" width="270"/>
-  <img src="samples/thumb-web.png" width="270"/>
-</p>
-<p>
-  <img src="samples/thumb-ott.png" width="270"/>
-  <img src="samples/thumb-script.png" width="270"/>
-</p>
+---
+
+### 4. E-Commerce Backend API — ShopCore
+> JWT auth and role management, product catalogue, cart, transactional checkout with stock locking, GST pricing engine, order state machine
+
+Built with: Python, FastAPI, PostgreSQL, Docker · [View Code →](backend-api/)
+
+---
+
+### 5. AI Document Q&A — DocAssist
+> Upload your documents, ask questions, get answers with exact citations. CLI and HTTP API.
+
+Built with: Python, Claude API, FastAPI · [View Code →](ai-assistant/)
+
+---
+
+### 6. Sales Analytics Dashboard
+> ETL pipeline that cleans messy spreadsheet data, loads it into a database, computes KPIs, and renders an interactive dashboard
+
+Built with: Python, pandas, SQLite, Chart.js · [View Code →](sales-analytics/)
+
+---
+
+## Why Work With Me
+
+- **I ship fast.** MVPs in 2–3 weeks, not 2–3 months.
+- **Full-stack, one person.** No handoffs between frontend, backend, and deployment teams. I do it all.
+- **Production quality.** Real auth, real data handling, real error handling. Not tutorial code.
+- **Clear communication.** Daily updates, screen recordings of progress, no surprises.
+
+---
+
+## Let's Talk
+
+If you have a product idea, a broken app, or a feature that needs building — reach out:
+
+- **Fiverr:** [fiverr.com/ashish_kha](https://www.fiverr.com/ashish_kha)
+- **GitHub:** [github.com/ashishkha1000](https://github.com/ashishkha1000)
+- **Email:** ashishkha1000@gmail.com
