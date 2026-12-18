@@ -1,87 +1,40 @@
-# I Build Production-Ready Apps — Fast
+# Ashish — Multi-Track Portfolio (`my-projects`)
 
-**Ashish Kha** · Full-Stack Mobile & Web Developer · Mumbai, India (Remote Worldwide)
+Live portfolio site: `https://ashishkha1000.github.io/my-projects/` *(enable **Settings → Pages → Deploy from branch → main / root** after pushing)*
 
-I turn ideas into shipped products. Cross-platform mobile apps, web apps, backends, AI tools — from first commit to app store. **9+ years building software**, specializing in Android TV, OTT streaming, and Flutter apps.
+This repository showcases my remote service, product, and evaluation tracks spanning **full-stack development, AI automation, DevOps, UGC video creation, digital templates, AI evaluation, usability testing, tutoring, print-on-demand, remote operations, and SaaS guides**.
 
-> **Looking for a developer?** I deliver working MVPs in 2–3 weeks, not months.
-> [Hire me on Fiverr](https://www.fiverr.com/ashish_kha) · ashishkha1000@gmail.com
+## Portfolio Tracks
 
----
+| Track | Category | Focus & Deliverables | Target Platforms |
+| :--- | :--- | :--- | :--- |
+| Full-Stack, AI & DevOps | Tech & AI | Web apps, REST APIs, AI workflow automation, CI/CD & cloud deployment | Direct Contracts, GitHub, LinkedIn |
+| UGC Videos & D2C Ads | Creative | 15–45s vertical (9:16) product demos, hooks & ad creative retainers | Direct Brand Outreach, Instagram |
+| Digital Templates & Toolkits | Digital Products | Notion dashboards, Google Sheets calculators & Canva templates | Gumroad, Topmate |
+| AI Evaluation & Coding QA | Tech & AI | LLM output grading, reasoning checks, coding QA & multilingual review | DataAnnotation, Outlier, Mercor, Telus Digital, Welocalize |
+| Website & App Usability Testing | Testing & Ops | Think-aloud UX audits, game testing & reproducible bug reports | UserTesting, uTest, PlaytestCloud, Testbirds |
+| 1:1 Mentoring & Tutoring | Testing & Ops | Resume reviews, practical tech guidance, coding help & live Q&A | Topmate, Preply, Superprof, Filo |
+| Print-on-Demand Merch | Creative | 300 DPI typography & niche graphics with zero inventory | Redbubble, TeePublic, Blinkstore |
+| Remote Store & Community Ops | Testing & Ops | YouTube SEO uploads, Discord/Telegram moderation & listing ops | Direct Retainers |
+| SaaS Tutorials & Affiliates | Digital Products | Practical tool walkthroughs, setup guides & comparisons | PartnerStack, Impact, Medium, YouTube Shorts |
 
-## What I Build
+## How to Host This Portfolio for Free (GitHub Pages)
 
-| Need | What You Get | Tech |
-|------|-------------|------|
-| **Mobile App** | Cross-platform iOS & Android, Play Store ready | Flutter, Dart, Kotlin |
-| **Web App** | Responsive, fast, production-grade | HTML, CSS, JavaScript |
-| **Backend / API** | Auth, payments, database, Docker deploy | Python, FastAPI, PostgreSQL |
-| **AI Assistant** | Chatbot that answers from your own docs | Claude API, RAG, FastAPI |
-| **Data Dashboard** | Automated reports and KPI tracking | Python, pandas, Chart.js |
+1. Push `index.html` and `README.md` to the `main` branch of `https://github.com/ashishkha1000/my-projects`.
+2. Open the repository on GitHub → **Settings** → **Pages**.
+3. Under **Build and deployment**, select **Deploy from a branch**, pick `main` and `/ (root)`, then click **Save**.
+4. Your live link (`https://ashishkha1000.github.io/my-projects/`) goes live in 1–2 minutes at **₹0 cost**.
 
----
+## Repository Structure
 
-## Shipped Projects — With Live Demos
+```text
+my-projects/
+├── index.html          # Single-file responsive GitHub Pages portfolio
+├── README.md           # Repo overview and setup instructions
+└── APPLY_CHECKLIST.md  # Personal tracker & copy-paste bios for platform sign-ups
+```
 
-### 1. Healthcare & Wellness App
-> Doctor consultations, lab booking, pharmacy, insurance claims, step/sleep/water tracking
+## Contact
 
-**[⬇ Download APK](https://github.com/ashishkha1000/my-projects/releases/download/flutter-health-app-v1.0.0/HealthApp-v1.0.0.apk)** · **[▶ Watch Demo Video](https://github.com/ashishkha1000/my-projects/releases/download/flutter-health-app-v1.0.0/HealthApp-Full-Flow.mp4)**
-
-Built with: Flutter, Dart, Kotlin · [View Code →](flutter-health-app/)
-
----
-
-### 2. Stock Trading App
-> Real-time price feed (stress-tested at 200 ticks/sec), watchlists, buy/sell tickets, live P&L tracking
-
-**[⬇ Download APK](https://github.com/ashishkha1000/my-projects/releases/download/flutter-trading-app-v1.0.0/TradingApp-v1.0.0.apk)** · **[▶ Watch Walkthrough](https://github.com/ashishkha1000/my-projects/releases/download/flutter-trading-app-v1.0.0/TradingApp-Walkthrough.mp4)**
-
-Built with: Flutter, Dart · [View Code →](flutter-trading-app/)
-
----
-
-### 3. Internet Banking Web App — NovaBank
-> Account statements with CSV export, OTP-secured transfers, payee management with IFSC validation, bill pay, FDs, loan EMI calculator, card controls
-
-Built with: HTML, CSS, JavaScript · [View Code →](banking-web-app/)
-
----
-
-### 4. E-Commerce Backend API — ShopCore
-> JWT auth and role management, product catalogue, cart, transactional checkout with stock locking, GST pricing engine, order state machine
-
-Built with: Python, FastAPI, PostgreSQL, Docker · [View Code →](backend-api/)
-
----
-
-### 5. AI Document Q&A — DocAssist
-> Upload your documents, ask questions, get answers with exact citations. CLI and HTTP API.
-
-Built with: Python, Claude API, FastAPI · [View Code →](ai-assistant/)
-
----
-
-### 6. Sales Analytics Dashboard
-> ETL pipeline that cleans messy spreadsheet data, loads it into a database, computes KPIs, and renders an interactive dashboard
-
-Built with: Python, pandas, SQLite, Chart.js · [View Code →](sales-analytics/)
-
----
-
-## Why Work With Me
-
-- **I ship fast.** MVPs in 2–3 weeks, not 2–3 months.
-- **Full-stack, one person.** No handoffs between frontend, backend, and deployment teams. I do it all.
-- **Production quality.** Real auth, real data handling, real error handling. Not tutorial code.
-- **Clear communication.** Daily updates, screen recordings of progress, no surprises.
-
----
-
-## Let's Talk
-
-If you have a product idea, a broken app, or a feature that needs building — reach out:
-
-- **Fiverr:** [fiverr.com/ashish_kha](https://www.fiverr.com/ashish_kha)
-- **GitHub:** [github.com/ashishkha1000](https://github.com/ashishkha1000)
-- **Email:** ashishkha1000@gmail.com
+- GitHub: [ashishkha1000/my-projects](https://github.com/ashishkha1000/my-projects)
+- Open for remote contracts, retainers, evaluations, and collaborations.
