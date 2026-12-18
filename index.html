@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ashish — Tech, AI, UGC & Digital Portfolio</title>
-  <meta name="description" content="Portfolio covering full-stack development, AI automation, DevOps, UGC video creation, digital templates, AI evaluation, usability testing, and remote operations." />
+  <title>Ashish — Tech, AI, UGC &amp; Digital Portfolio</title>
+  <meta name="description" content="Portfolio showcasing real engineering projects (AI, Flutter, full-stack, backend APIs, media pipelines, analytics) plus UGC video creation, digital templates, AI evaluation, usability testing, and remote operations." />
   <style>
     :root {
       --bg: #0b0f17;
@@ -15,7 +15,6 @@
       --muted: #9aa7c2;
       --accent: #60a5fa;
       --accent-2: #34d399;
-      --warn: #fbbf24;
       --radius: 14px;
       --max: 1120px;
     }
@@ -48,7 +47,7 @@
       top: 0;
       z-index: 20;
       backdrop-filter: blur(12px);
-      background: rgba(11, 15, 23, 0.78);
+      background: rgba(11, 15, 23, 0.8);
       border-bottom: 1px solid rgba(36, 48, 71, 0.75);
     }
     .nav {
@@ -83,7 +82,7 @@
 
     /* Hero */
     .hero {
-      padding: 72px 0 44px;
+      padding: 68px 0 40px;
     }
     .badge {
       display: inline-flex;
@@ -98,7 +97,7 @@
       margin-bottom: 20px;
     }
     h1 {
-      font-size: clamp(2.1rem, 4.6vw, 3.4rem);
+      font-size: clamp(2.1rem, 4.6vw, 3.35rem);
       line-height: 1.12;
       letter-spacing: -0.03em;
       max-width: 820px;
@@ -112,8 +111,8 @@
     }
     .hero p {
       color: var(--muted);
-      font-size: 1.08rem;
-      max-width: 680px;
+      font-size: 1.06rem;
+      max-width: 690px;
       margin-bottom: 28px;
     }
     .cta-row {
@@ -144,7 +143,7 @@
     }
     .btn-secondary:hover { border-color: var(--accent); }
 
-    /* Filters */
+    /* Sections */
     .section {
       padding: 36px 0;
     }
@@ -154,7 +153,7 @@
       align-items: flex-end;
       justify-content: space-between;
       gap: 16px;
-      margin-bottom: 24px;
+      margin-bottom: 22px;
     }
     .section-head h2 {
       font-size: 1.65rem;
@@ -164,11 +163,13 @@
       color: var(--muted);
       font-size: 0.95rem;
     }
+
+    /* Filters */
     .filters {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      margin-bottom: 24px;
+      margin-bottom: 22px;
     }
     .filter-btn {
       padding: 7px 14px;
@@ -188,7 +189,7 @@
       border-color: var(--accent);
     }
 
-    /* Grid */
+    /* Grids & Cards */
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
@@ -227,7 +228,7 @@
       border: 1px solid var(--border);
     }
     .cost-pill {
-      font-size: 0.74rem;
+      font-size: 0.76rem;
       font-weight: 600;
       color: var(--accent-2);
     }
@@ -262,10 +263,17 @@
     .platform-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 6px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
       margin-top: auto;
-      padding-top: 8px;
+      padding-top: 10px;
       border-top: 1px solid rgba(36, 48, 71, 0.7);
+    }
+    .tags-inline {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
     }
     .platform {
       font-size: 0.78rem;
@@ -274,10 +282,20 @@
       padding: 3px 9px;
       border-radius: 6px;
     }
+    .repo-link {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+    .repo-link:hover {
+      color: var(--accent-2);
+      text-decoration: underline;
+    }
 
-    /* Info Box */
+    /* Contact Card */
     .contact-card {
-      margin: 24px 0 64px;
+      margin: 28px 0 64px;
       padding: 30px;
       border-radius: var(--radius);
       background: linear-gradient(135deg, rgba(18, 24, 38, 0.96), rgba(24, 32, 50, 0.96));
@@ -323,9 +341,10 @@
         <span>ashishkha1000</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
-        <a href="#tracks">Portfolio Tracks</a>
+        <a href="#projects">Projects</a>
+        <a href="#tracks">Service Tracks</a>
         <a href="#stack">Core Skills</a>
-        <a href="#contact">Work With Me</a>
+        <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
@@ -333,35 +352,173 @@
   <main id="top" class="container">
     <section class="hero">
       <div class="badge">Available for Remote Contracts, Evaluations &amp; Collaborations</div>
-      <h1>Building <span class="gradient-text">tech solutions, AI workflows, UGC ads</span> &amp; digital products.</h1>
+      <h1>Building <span class="gradient-text">tech solutions, AI workflows, media pipelines</span> &amp; UGC ads.</h1>
       <p>
-        A single hub showcasing my active portfolio tracks across full-stack engineering, AI automation, DevOps,
-        short-form UGC video creation, digital templates, AI evaluation, usability testing, tutoring, and remote operations.
+        Explore my live GitHub projects across AI assistants, backend APIs, banking web apps, Flutter mobile apps,
+        media pipelines, and sales analytics—plus my zero-cost service tracks for remote work and digital products.
       </p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="#tracks">Explore All Tracks</a>
-        <a class="btn btn-secondary" href="https://github.com/ashishkha1000/my-projects" target="_blank" rel="noopener">View GitHub Repository</a>
+        <a class="btn btn-primary" href="#projects">View My 9 Projects</a>
+        <a class="btn btn-secondary" href="#tracks">Service Tracks</a>
+        <a class="btn btn-secondary" href="https://github.com/ashishkha1000/my-projects" target="_blank" rel="noopener">Open GitHub Repo</a>
       </div>
     </section>
 
+    <!-- REAL GITHUB PROJECTS -->
+    <section id="projects" class="section">
+      <div class="section-head">
+        <div>
+          <h2>Featured Projects</h2>
+          <p>Direct links to every project folder inside <code>ashishkha1000/my-projects</code>.</p>
+        </div>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filter GitHub projects">
+        <button class="filter-btn active" data-group="project" data-filter="all">All Projects (9)</button>
+        <button class="filter-btn" data-group="project" data-filter="ai-data">AI &amp; Data</button>
+        <button class="filter-btn" data-group="project" data-filter="web-api">Web &amp; Backend</button>
+        <button class="filter-btn" data-group="project" data-filter="mobile">Flutter Apps</button>
+        <button class="filter-btn" data-group="project" data-filter="pipelines">Media &amp; Samples</button>
+      </div>
+
+      <div class="grid" id="project-grid">
+        <article class="card" data-category="ai-data">
+          <div class="card-top">
+            <span class="tag">AI &amp; Automation</span>
+            <span class="cost-pill">ai-assistant</span>
+          </div>
+          <h3>AI Assistant</h3>
+          <p>Intelligent assistant project covering prompt handling, automated responses, and practical AI integration workflows.</p>
+          <div class="platform-row">
+            <div class="tags-inline"><span class="platform">AI</span><span class="platform">Automation</span></div>
+            <a class="repo-link" href="https://github.com/ashishkha1000/my-projects/tree/main/ai-assistant" target="_blank" rel="noopener">Open Folder →</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="web-api">
+          <div class="card-top">
+            <span class="tag">Backend</span>
+            <span class="cost-pill">backend-api</span>
+          </div>
+          <h3>Backend API Service</h3>
+          <p>Structured backend API codebase designed for reliable data handling, endpoint routing, and client application integration.</p>
+          <div class="platform-row">
+            <div class="tags-inline"><span class="platform">API</span><span class="platform">Backend</span></div>
+            <a class="repo-link" href="https://github.com/ashishkha1000/my-projects/tree/main/backend-api" target="_blank" rel="noopener">Open Folder →</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="web-api">
+          <div class="card-top">
+            <span class="tag">Full-Stack Web</span>
+            <span class="cost-pill">banking-web-app</span>
+          </div>
+          <h3>Banking Web Application</h3>
+          <p>Web-based banking application focusing on core account interfaces, transaction workflows, and responsive UI structure.</p>
+          <div class="platform-row">
+            <div class="tags-inline"><span class="platform">Web App</span><span class="platform">FinTech</span></div>
+            <a class="repo-link" href="https://github.com/ashishkha1000/my-projects/tree/main/banking-web-app" target="_blank" rel="noopener">Open Folder →</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="mobile">
+          <div class="card-top">
+            <span class="tag">Mobile App</span>
+            <span class="cost-pill">flutter-health-app</span>
+          </div>
+          <h3>Flutter Health App</h3>
+          <p>Cross-platform Flutter mobile application built around health tracking and user-friendly mobile experiences.</p>
+          <div class="platform-row">
+            <div class="tags-inline"><span class="platform">Flutter</span><span class="platform">Health</span></div>
+            <a class="repo-link" href="https://github.com/ashishkha1000/my-projects/tree/main/flutter-health-app" target="_blank" rel="noopener">Open Folder →</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="mobile">
+          <div class="card-top">
+            <span class="tag">Mobile App</span>
+            <span class="cost-pill">flutter-trading-app</span>
+          </div>
+          <h3>Flutter Trading App</h3>
+          <p>Cross-platform Flutter mobile interface designed for trading views, market monitoring, and clean mobile navigation.</p>
+          <div class="platform-row">
+            <div class="tags-inline"><span class="platform">Flutter</span><span class="platform">Trading</span></div>
+            <a class="repo-link" href="https://github.com/ashishkha1000/my-projects/tree/main/flutter-trading-app" target="_blank" rel="noopener">Open Folder →</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="pipelines">
+          <div class="card-top">
+            <span class="tag">Media &amp; QA</span>
+            <span class="cost-pill">media-qa-pipeline</span>
+          </div>
+          <h3>Media QA Pipeline</h3>
+          <p>Automated quality-assurance pipeline built for inspecting media assets, catching issues, and streamlining review checks.</p>
+          <div class="platform-row">
+            <div class="tags-inline"><span class="platform">QA</span><span class="platform">Pipeline</span></div>
+            <a class="repo-link" href="https://github.com/ashishkha1000/my-projects/tree/main/media-qa-pipeline" target="_blank" rel="noopener">Open Folder →</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="pipelines">
+          <div class="card-top">
+            <span class="tag">Media Engineering</span>
+            <span class="cost-pill">media-transcode-pipeline</span>
+          </div>
+          <h3>Media Transcode Pipeline</h3>
+          <p>Automated video/media transcoding workflow focused on processing, converting, and packaging assets consistently.</p>
+          <div class="platform-row">
+            <div class="tags-inline"><span class="platform">Media</span><span class="platform">Transcoding</span></div>
+            <a class="repo-link" href="https://github.com/ashishkha1000/my-projects/tree/main/media-transcode-pipeline" target="_blank" rel="noopener">Open Folder →</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="ai-data">
+          <div class="card-top">
+            <span class="tag">Analytics</span>
+            <span class="cost-pill">sales-analytics</span>
+          </div>
+          <h3>Sales Analytics</h3>
+          <p>Data analysis project structured around sales metrics, trend exploration, and actionable reporting insights.</p>
+          <div class="platform-row">
+            <div class="tags-inline"><span class="platform">Analytics</span><span class="platform">Data</span></div>
+            <a class="repo-link" href="https://github.com/ashishkha1000/my-projects/tree/main/sales-analytics" target="_blank" rel="noopener">Open Folder →</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="pipelines">
+          <div class="card-top">
+            <span class="tag">Showcase</span>
+            <span class="cost-pill">samples</span>
+          </div>
+          <h3>Work Samples</h3>
+          <p>Curated sample files, demos, and reference outputs ready for quick review by clients, brands, and hiring teams.</p>
+          <div class="platform-row">
+            <div class="tags-inline"><span class="platform">Samples</span><span class="platform">Demos</span></div>
+            <a class="repo-link" href="https://github.com/ashishkha1000/my-projects/tree/main/samples" target="_blank" rel="noopener">Open Folder →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ZERO-COST SERVICE & INCOME TRACKS -->
     <section id="tracks" class="section">
       <div class="section-head">
         <div>
           <h2>Portfolio &amp; Service Tracks</h2>
-          <p>Filter by category to inspect deliverables, focus areas, and target platforms.</p>
+          <p>Filter by category to inspect remote services, deliverables, and target platforms.</p>
         </div>
       </div>
 
       <div class="filters" role="group" aria-label="Filter portfolio tracks">
-        <button class="filter-btn active" data-filter="all">All Tracks (9)</button>
-        <button class="filter-btn" data-filter="tech">Tech &amp; AI</button>
-        <button class="filter-btn" data-filter="media">UGC &amp; Creative</button>
-        <button class="filter-btn" data-filter="digital">Digital Products</button>
-        <button class="filter-btn" data-filter="ops">Testing &amp; Ops</button>
+        <button class="filter-btn active" data-group="track" data-filter="all">All Tracks (9)</button>
+        <button class="filter-btn" data-group="track" data-filter="tech">Tech &amp; AI</button>
+        <button class="filter-btn" data-group="track" data-filter="media">UGC &amp; Creative</button>
+        <button class="filter-btn" data-group="track" data-filter="digital">Digital Products</button>
+        <button class="filter-btn" data-group="track" data-filter="ops">Testing &amp; Ops</button>
       </div>
 
       <div class="grid" id="track-grid">
-        <!-- 1. Full-Stack, AI & DevOps -->
         <article class="card" data-category="tech">
           <div class="card-top">
             <span class="tag">Tech &amp; AI</span>
@@ -375,13 +532,14 @@
             <li>Docker, cloud deployment &amp; CI/CD reliability</li>
           </ul>
           <div class="platform-row">
-            <span class="platform">GitHub</span>
-            <span class="platform">Direct Contracts</span>
-            <span class="platform">LinkedIn</span>
+            <div class="tags-inline">
+              <span class="platform">GitHub</span>
+              <span class="platform">Direct Contracts</span>
+              <span class="platform">LinkedIn</span>
+            </div>
           </div>
         </article>
 
-        <!-- 2. UGC Video Creation -->
         <article class="card" data-category="media">
           <div class="card-top">
             <span class="tag">UGC &amp; Creative</span>
@@ -395,13 +553,14 @@
             <li>Monthly creative retainer packs for D2C brands</li>
           </ul>
           <div class="platform-row">
-            <span class="platform">Instagram DM</span>
-            <span class="platform">Google Drive Reel</span>
-            <span class="platform">Direct Brand Outreach</span>
+            <div class="tags-inline">
+              <span class="platform">Instagram DM</span>
+              <span class="platform">Google Drive Reel</span>
+              <span class="platform">Brand Outreach</span>
+            </div>
           </div>
         </article>
 
-        <!-- 3. Digital Templates & Toolkits -->
         <article class="card" data-category="digital">
           <div class="card-top">
             <span class="tag">Digital Products</span>
@@ -415,13 +574,14 @@
             <li>Clean resume &amp; social carousel packs</li>
           </ul>
           <div class="platform-row">
-            <span class="platform">Gumroad</span>
-            <span class="platform">Topmate</span>
-            <span class="platform">Notion</span>
+            <div class="tags-inline">
+              <span class="platform">Gumroad</span>
+              <span class="platform">Topmate</span>
+              <span class="platform">Notion</span>
+            </div>
           </div>
         </article>
 
-        <!-- 4. AI Evaluation & Model Training -->
         <article class="card" data-category="tech">
           <div class="card-top">
             <span class="tag">Tech &amp; AI</span>
@@ -435,15 +595,16 @@
             <li>Multilingual (English / Indian languages) QA</li>
           </ul>
           <div class="platform-row">
-            <span class="platform">DataAnnotation</span>
-            <span class="platform">Outlier</span>
-            <span class="platform">Mercor</span>
-            <span class="platform">Telus Digital</span>
-            <span class="platform">Welocalize</span>
+            <div class="tags-inline">
+              <span class="platform">DataAnnotation</span>
+              <span class="platform">Outlier</span>
+              <span class="platform">Mercor</span>
+              <span class="platform">Telus Digital</span>
+              <span class="platform">Welocalize</span>
+            </div>
           </div>
         </article>
 
-        <!-- 5. Usability & Bug Testing -->
         <article class="card" data-category="ops">
           <div class="card-top">
             <span class="tag">Testing &amp; Ops</span>
@@ -457,14 +618,15 @@
             <li>Functional bug reproduction &amp; severity logging</li>
           </ul>
           <div class="platform-row">
-            <span class="platform">UserTesting</span>
-            <span class="platform">uTest</span>
-            <span class="platform">PlaytestCloud</span>
-            <span class="platform">Testbirds</span>
+            <div class="tags-inline">
+              <span class="platform">UserTesting</span>
+              <span class="platform">uTest</span>
+              <span class="platform">PlaytestCloud</span>
+              <span class="platform">Testbirds</span>
+            </div>
           </div>
         </article>
 
-        <!-- 6. 1:1 Mentoring & Tutoring -->
         <article class="card" data-category="ops">
           <div class="card-top">
             <span class="tag">Testing &amp; Ops</span>
@@ -478,14 +640,15 @@
             <li>Async Q&amp;A and actionable next-step notes</li>
           </ul>
           <div class="platform-row">
-            <span class="platform">Topmate</span>
-            <span class="platform">Preply</span>
-            <span class="platform">Superprof</span>
-            <span class="platform">Filo</span>
+            <div class="tags-inline">
+              <span class="platform">Topmate</span>
+              <span class="platform">Preply</span>
+              <span class="platform">Superprof</span>
+              <span class="platform">Filo</span>
+            </div>
           </div>
         </article>
 
-        <!-- 7. Print-on-Demand Designs -->
         <article class="card" data-category="media">
           <div class="card-top">
             <span class="tag">UGC &amp; Creative</span>
@@ -499,13 +662,14 @@
             <li>Zero inventory, automated fulfillment</li>
           </ul>
           <div class="platform-row">
-            <span class="platform">Redbubble</span>
-            <span class="platform">TeePublic</span>
-            <span class="platform">Blinkstore</span>
+            <div class="tags-inline">
+              <span class="platform">Redbubble</span>
+              <span class="platform">TeePublic</span>
+              <span class="platform">Blinkstore</span>
+            </div>
           </div>
         </article>
 
-        <!-- 8. Remote Operations & Community Ops -->
         <article class="card" data-category="ops">
           <div class="card-top">
             <span class="tag">Testing &amp; Ops</span>
@@ -519,13 +683,14 @@
             <li>Product listing hygiene &amp; inbox triage</li>
           </ul>
           <div class="platform-row">
-            <span class="platform">Direct Outreach</span>
-            <span class="platform">Discord</span>
-            <span class="platform">Shopify / Amazon Ops</span>
+            <div class="tags-inline">
+              <span class="platform">Direct Outreach</span>
+              <span class="platform">Discord</span>
+              <span class="platform">Store Ops</span>
+            </div>
           </div>
         </article>
 
-        <!-- 9. SaaS Affiliate Tutorials -->
         <article class="card" data-category="digital">
           <div class="card-top">
             <span class="tag">Digital Products</span>
@@ -539,10 +704,12 @@
             <li>Recurring software partner commissions</li>
           </ul>
           <div class="platform-row">
-            <span class="platform">PartnerStack</span>
-            <span class="platform">Impact</span>
-            <span class="platform">Medium</span>
-            <span class="platform">YouTube Shorts</span>
+            <div class="tags-inline">
+              <span class="platform">PartnerStack</span>
+              <span class="platform">Impact</span>
+              <span class="platform">Medium</span>
+              <span class="platform">YouTube Shorts</span>
+            </div>
           </div>
         </article>
       </div>
@@ -558,7 +725,7 @@
       <div class="grid">
         <div class="card">
           <h3>Engineering &amp; AI</h3>
-          <p>Full-stack web apps, REST APIs, Python &amp; JavaScript automation, Git/GitHub workflows, Docker, DevOps fundamentals, and LLM prompt evaluation.</p>
+          <p>Full-stack web apps, Flutter mobile apps, backend APIs, media pipelines, data analytics, Git/GitHub workflows, DevOps, and LLM evaluation.</p>
         </div>
         <div class="card">
           <h3>Content &amp; Creative</h3>
@@ -575,7 +742,7 @@
       <div>
         <h2>Open for Remote Projects &amp; Retainers</h2>
         <p>
-          Whether you need a web/AI build, short-form UGC ads, a QA tester, or reliable remote operations support,
+          Whether you need a web, mobile, or AI build, short-form UGC ads, a QA tester, or reliable remote operations support,
           reach out directly via GitHub.
         </p>
       </div>
@@ -589,15 +756,18 @@
   </footer>
 
   <script>
-    const buttons = document.querySelectorAll('.filter-btn');
-    const cards = document.querySelectorAll('#track-grid .card');
+    const filterGroups = {
+      project: document.querySelectorAll('#project-grid .card'),
+      track: document.querySelectorAll('#track-grid .card')
+    };
 
-    buttons.forEach(btn => {
+    document.querySelectorAll('.filter-btn').forEach(btn => {
       btn.addEventListener('click', () => {
-        buttons.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
+        const group = btn.dataset.group;
         const filter = btn.dataset.filter;
-        cards.forEach(card => {
+        document.querySelectorAll(`.filter-btn[data-group="${group}"]`).forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        filterGroups[group].forEach(card => {
           if (filter === 'all' || card.dataset.category === filter) {
             card.classList.remove('hidden');
           } else {

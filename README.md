@@ -1,10 +1,24 @@
-# Ashish — Multi-Track Portfolio (`my-projects`)
+# Ashish — Projects & Multi-Track Portfolio (`my-projects`)
 
-Live portfolio site: `https://ashishkha1000.github.io/my-projects/` *(enable **Settings → Pages → Deploy from branch → main / root** after pushing)*
+Live portfolio site: `https://ashishkha1000.github.io/my-projects/` *(enable **Settings → Pages → Deploy from branch → main / root**)*
 
-This repository showcases my remote service, product, and evaluation tracks spanning **full-stack development, AI automation, DevOps, UGC video creation, digital templates, AI evaluation, usability testing, tutoring, print-on-demand, remote operations, and SaaS guides**.
+This repository brings together my engineering projects (AI, backend APIs, banking web app, Flutter mobile apps, media pipelines, and sales analytics) alongside my remote service, product, and evaluation tracks.
 
-## Portfolio Tracks
+## Featured Projects
+
+| Project | Folder | Focus Area |
+| :--- | :--- | :--- |
+| AI Assistant | [ai-assistant](./ai-assistant) | AI workflows, prompt handling & automation |
+| Backend API | [backend-api](./backend-api) | Backend API service & data routing |
+| Banking Web App | [banking-web-app](./banking-web-app) | Web banking interface & workflows |
+| Flutter Health App | [flutter-health-app](./flutter-health-app) | Cross-platform Flutter health app |
+| Flutter Trading App | [flutter-trading-app](./flutter-trading-app) | Cross-platform Flutter trading app |
+| Media QA Pipeline | [media-qa-pipeline](./media-qa-pipeline) | Automated media quality assurance |
+| Media Transcode Pipeline | [media-transcode-pipeline](./media-transcode-pipeline) | Automated video/media transcoding |
+| Sales Analytics | [sales-analytics](./sales-analytics) | Sales data analysis & reporting |
+| Samples | [samples](./samples) | Curated work samples & demos |
+
+## Service & Zero-Cost Income Tracks
 
 | Track | Category | Focus & Deliverables | Target Platforms |
 | :--- | :--- | :--- | :--- |
@@ -18,21 +32,12 @@ This repository showcases my remote service, product, and evaluation tracks span
 | Remote Store & Community Ops | Testing & Ops | YouTube SEO uploads, Discord/Telegram moderation & listing ops | Direct Retainers |
 | SaaS Tutorials & Affiliates | Digital Products | Practical tool walkthroughs, setup guides & comparisons | PartnerStack, Impact, Medium, YouTube Shorts |
 
-## How to Host This Portfolio for Free (GitHub Pages)
+## Host This Portfolio for Free (GitHub Pages)
 
 1. Push `index.html` and `README.md` to the `main` branch of `https://github.com/ashishkha1000/my-projects`.
 2. Open the repository on GitHub → **Settings** → **Pages**.
 3. Under **Build and deployment**, select **Deploy from a branch**, pick `main` and `/ (root)`, then click **Save**.
 4. Your live link (`https://ashishkha1000.github.io/my-projects/`) goes live in 1–2 minutes at **₹0 cost**.
-
-## Repository Structure
-
-```text
-my-projects/
-├── index.html          # Single-file responsive GitHub Pages portfolio
-├── README.md           # Repo overview and setup instructions
-└── APPLY_CHECKLIST.md  # Personal tracker & copy-paste bios for platform sign-ups
-```
 
 ## Contact
 
